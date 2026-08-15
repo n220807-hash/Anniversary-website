@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- 1. Password screen -->
+    <section class="screen active" id="passwordScreen">
+      <div class="card password-card">
+        <div class="art">
+          <div class="heart">♥</div>
+          <div class="couple">🐰 🧸</div>
+          <div class="mini-hearts">♥ ♥ ♥</div>
+        </div>
+
+        <div class="keypad-area">
+          <h2>Enter a passcode</h2>
+          <div class="passcode" id="passcode">
+            <span>*</span><span>*</span><span>*</span><span>*</span>
+          </div>
+
+          <div class="keypad">
+            <button data-key="1">1</button>
+            <button data-key="2">2</button>
+            <button data-key="3">3</button>
+            <button data-key="4">4</button>
+            <button data-key="5">5</button>
+            <button data-key="6">6</button>
+            <button data-key="7">7</button>
+            <button data-key="8">8</button>
+            <button data-key="9">9</button>
+            <button data-key="*">*</button>
+            <button data-key="0">0</button>
+            <button data-key="#">#</button>
+          </div>
+
+          <button class="unlock" id="unlockBtn">UNLOCK</button>
+          <p class="hint">Hint: choose your special 4-digit date 💕</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Wrong password -->
+    <section class="screen" id="wrongScreen">
+      <div class="message-card">
+        <div class="big-art">🧸<span>💗</span>🐰</div>
+        <h1>WRONG PASSCODE!</h1>
+        <button class="red-btn" onclick="showScreen('passwordScreen')">TRY AGAIN</button>
+      </div>
+    </section>
+
+    <!-- 3. Special question -->
+    <section class="screen" id="questionScreen">
+      <div class="message-card">
+        <h2>I made something special for u</h2>
+        <p>Do u wanna see it? 💌</p>
+        <div class="big-art">🐰 🎁 🧸</div>
+
+        <div class="yes-no">
+          <button class="yes" onclick="showScreen('loveScreen')">YES</button>
+          <button class="no" id="noBtn">NO</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Love screen -->
+    <section class="screen" id="loveScreen">
+      <div class="message-card">
+        <div class="big-art">🐰 💗 🧸</div>
+        <h1>HAPPY RAKSHABANDAN BHASKAR ANNAYYA</h1>
+        <div class="love-text">I LOVE YOU</div>
+        <button class="red-btn" onclick="showScreen('wishScreen')">OPEN MY WISH 💌</button>
+      </div>
+    </section>
+
+    <!-- 5. Wish screen -->
+    <section class="screen" id="wishScreen">
+      <div class="wish-card">
+        <div class="sticker">💌</div>
+        <h1>MY WISH FOR U</h1>
+        <p>
+          Happy rakshabandan, my favrite brother from another mother. 💗<br><br>
+          I hope our relation stays like this forever and be so special . 
+          Don`t know how we have been this much close but somehow you are the best person in my life.
+          Hope we create so many memories together...🌷<br><br>
+          Keep smiling and always remember that you are loved. 💕
+        </p>
+        <button class="red-btn" onclick="showScreen('hugScreen')">NEXT 💗</button>
+      </div>
+    </section>
+
+    <!-- 6. Hug -->
+    <section class="screen" id="hugScreen">
+      <div class="message-card">
+        <h1>VIRTUAL HUG FOR YA!</h1>
+        <div class="hug-art">🧸 🤗 🐰</div>
+        <p class="subtitle">Sending you the biggest virtual hug! 💕</p>
+        <button class="red-btn" onclick="showScreen('finalScreen')">ONE MORE 💗</button>
+      </div>
+    </section>
+
+    <!-- 7. Final -->
+    <section class="screen" id="finalScreen">
+      <div class="message-card final-card">
+        <div class="clouds">☁️ ☁️ ☁️</div>
+        <h1>WILL YOU BE MY BROTHER FOREVER? 💗</h1>
+        <div class="landscape">🌄</div>
+        <p>Forever starts with one little yes. 💕</p>
+        <button class="yes final-yes" onclick="celebrate()">YES 💗</button>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="hearts"></div>
+  <script src="script.js"></script>
+</body>
+</html>
